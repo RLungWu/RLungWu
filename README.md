@@ -25,12 +25,6 @@
   - 自動化電腦與零件設定，降低錯誤率  
   - 導入 SnipeIT IT 資產管理系統，提升資源透明度  
 
----
-
-## 📂 Featured Projects
-- [Lumiii Dog AI Agent](https://github.com/your-repo) – 軟硬體整合與邊緣部署  
-- [Model Quantization Demo](https://github.com/your-repo) – 模型壓縮與推理最佳化實驗  
-- [DesignLens](https://github.com/RLungWu/DesignLens) - 專精於預測裝潢風格，且可以預測相關的裝潢價格
 
 ---
 
