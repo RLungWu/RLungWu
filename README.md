@@ -1,35 +1,54 @@
-# 👋 Hi, I'm 吳佶倞  
+# Chi-Liang Wu 吳佶倞
 
-🎓 我目前就讀於成功大學碩士班，詹寶珠教授實驗室的學生 / 資策會AI實習生，專注於 **AI Agent、MLLM/VLM、Fine-tune**。  
-💻 擁有 **AI 模型最佳化** 與 **系統整合** 經驗，喜歡將研究成果落地成實際應用。  
-🌱 目前持續學習 **模型壓縮** 、 **模型微調** 、**Agent 相關系統建置**。  
+**Trustworthy & Multimodal AI · Model Reliability and Evaluation**
 
----
+I'm an M.S. student in Electrical Engineering at National Cheng Kung University, focused on **trustworthy AI and the reliability of multimodal models**. I design controlled experiments and large-scale evaluations to examine whether model outputs respond to changes in visual evidence. I also deploy language and vision models on real devices and robotic platforms.
 
-## 🛠 Skills
-- **Programming**: Python, C++  
-- **AI/ML**: PyTorch, HuggingFace, TensorRT, ONNX  
-- **System/Tools**: GitHub, Docker, CI/CD, Linux  
-- **Other**: IT 資產管理 (SnipeIT), 自動化腳本  
+[GitHub](https://github.com/RLungWu) · [Email](mailto:liang.cl.wu@gmail.com)
 
----
+## Research & Experience
 
-## 💼 Experience
-- **AI Intern @ 資策會AI院**  
-  - 主導 Lumiii Dog (Physical AI Agent) 技術選型與落地  
-  - 模型量化與 Agent 架構設計，成功部署於 Jetson Orin  
-  - 建立 GitHub 工作流程，提升團隊效率  
+### Evidence Reliability of Multimodal Pathology Report Generation Models
 
-- **IT Support Intern @ Dcard**  
-  - 解決軟硬體服務台問題，縮短平均處理時間  
-  - 自動化電腦與零件設定，降低錯誤率  
-  - 導入 SnipeIT IT 資產管理系統，提升資源透明度  
+**National Cheng Kung University · Research · 2026–Present**
 
+- Designed controlled interventions on whole-slide image (WSI) representations to test whether generated clinical claims follow changes in the underlying visual evidence.
+- Built an end-to-end evaluation pipeline covering cohort construction, endpoint validation, controlled representation mixing, multi-seed generation, quality control, and behavioral analysis across **8,000 generated pathology reports**.
+- Identified systematic diagnostic tendencies and uneven responsiveness to evidence at both the diagnosis and individual claim levels.
+- Ran experiments with **PyTorch on Linux GPU workstations and a Slurm cluster**.
 
----
+### VLM-based Navigation for Quadruped Robots
 
-## 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/your-link)  
+**Institute for Information Industry (III) · Research Intern · 2025**
 
----
-⭐️ From RLungWu
+- Integrated and evaluated a NaVILA-related vision-language navigation system on a physical quadruped robot in a real test environment.
+- Deployed and adapted on-device inference on **NVIDIA Jetson AGX Orin** and served the pipeline with **vLLM**, addressing performance and deployment constraints.
+- Explored visual-input transformations, including spatially partitioned views, that improved the model's left/right navigation signal quality.
+- Established experiment tracking and reproducible runs within a larger robot-navigation inference stack.
+
+## Selected Project
+
+### [RunGuard](https://github.com/RLungWu/RunGuard)
+
+An **ML experiment regression-testing system under development**, designed to use experimental evidence to detect regressions introduced by model changes. The project aims to centralize and organize training records across W&B and MLflow.
+
+- Own the architecture, implementation, testing, and iterative development.
+- Practice production-oriented software engineering and build experience developing systems beyond research prototypes.
+
+## Technical Focus
+
+| Area | Technologies & Practices |
+| --- | --- |
+| Model Evaluation | Controlled interventions, multi-seed evaluation, quality control, model behavior analysis |
+| Multimodal AI | PyTorch, WSI representations, vision-language models, pathology report generation |
+| Inference & Systems | vLLM, NVIDIA Jetson AGX Orin, Linux, Slurm |
+| Software Engineering | System architecture, testing, experiment tracking, reproducible workflows |
+
+## Education
+
+- **National Cheng Kung University (NCKU)** — M.S., Electrical Engineering (Computer Science / Info Track) · 2025–2027 (Expected)
+- **National Taiwan University (NTU)** — B.B.A., Information Management · 2020–2025
+
+## Currently Exploring
+
+Exploring **MLX and local LLM inference on Apple Silicon**, with an emphasis on understanding inference performance and system-level behavior.
