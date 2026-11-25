@@ -26,7 +26,11 @@ I'm an M.S. student in Electrical Engineering at National Cheng Kung University,
 - Explored visual-input transformations, including spatially partitioned views, that improved the model's left/right navigation signal quality.
 - Established experiment tracking and reproducible runs within a larger robot-navigation inference stack.
 
-## Selected Project
+## Selected Projects
+
+### Autonomous Parameter-Tuning Agent for Nuclear Fusion
+
+Developing an **AI agent for autonomous parameter tuning in nuclear fusion**.
 
 ### [RunGuard](https://github.com/RLungWu/RunGuard)
 
@@ -48,6 +52,7 @@ An **ML experiment regression-testing system under development**, designed to us
 
 - **National Cheng Kung University (NCKU)** — M.S., Electrical Engineering (Computer Science / Info Track) · 2025–2027 (Expected)
 - **National Taiwan University (NTU)** — B.B.A., Information Management · 2020–2025
+- **NHH** — Six-month exchange following graduation from NTU
 
 ## Currently Exploring
 
