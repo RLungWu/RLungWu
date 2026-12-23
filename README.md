@@ -2,71 +2,36 @@
 
 **Trustworthy & Multimodal AI · Model Reliability and Evaluation**
 
-I'm an M.S. student in Electrical Engineering at National Cheng Kung University, focused on **trustworthy AI and the reliability of multimodal models**. I design controlled experiments and large-scale evaluations to examine whether model outputs respond to changes in visual evidence. I also deploy language and vision models on real devices and robotic platforms.
+I'm an M.S. student in Electrical Engineering at National Cheng Kung University. I research **whether AI outputs are supported by evidence**, and I have experience deploying language and vision models on robots.
 
 [LinkedIn](https://www.linkedin.com/in/chi-liangwu-larry/) · [Email](mailto:liang.cl.wu@gmail.com)
 
 ## Research & Experience
 
-### Evidence Reliability of Multimodal Pathology Report Generation Models
+**Trustworthy AI for Pathology** · National Cheng Kung University · 2026–Present<br>
+Building an agent that checks AI-written descriptions of breast cancer pathology images against image evidence, aiming to correct errors without introducing new ones. Earlier work evaluated the reliability of AI-generated pathology reports.
 
-**National Cheng Kung University · Research · 2026–Present**
+**AI Agents for Nuclear Fusion** · National Cheng Kung University · 2026<br>
+Designing a system that independently verifies the answers AI agents propose for plasma design problems.
 
-- Designed controlled interventions on whole-slide image (WSI) representations to test whether generated clinical claims follow changes in the underlying visual evidence.
-- Built an end-to-end evaluation pipeline covering cohort construction, endpoint validation, controlled representation mixing, multi-seed generation, quality control, and behavioral analysis across **8,000 generated pathology reports**.
-- Identified systematic diagnostic tendencies and uneven responsiveness to evidence at both the diagnosis and individual claim levels.
-- Ran experiments with **PyTorch on Linux GPU workstations and a Slurm cluster**.
+**Language and Vision Models for Quadruped Robots** · Institute for Information Industry (III) · Research Intern · 2025–2026<br>
+Developed software connecting language and vision-language models to a physical robot, including voice control, navigation, and on-device deployment.
 
-### VLM-based Navigation for Quadruped Robots
+## Projects
 
-**Institute for Information Industry (III) · Research Intern · 2025**
+- **[PromptTrail](https://github.com/RLungWu/prompttrail)**: a terminal app for thinking through questions with Claude Code and Codex side by side, with your own notes in the same timeline.
+- **[RunGuard](https://github.com/RLungWu/RunGuard)**: a regression-testing tool for ML experiments that helps tell real improvements from unstable results. In early development.
 
-- Integrated and evaluated a NaVILA-related vision-language navigation system on a physical quadruped robot in a real test environment.
-- Deployed and adapted on-device inference on **NVIDIA Jetson AGX Orin** and served the pipeline with **vLLM**, addressing performance and deployment constraints.
-- Explored visual-input transformations, including spatially partitioned views, that improved the model's left/right navigation signal quality.
-- Established experiment tracking and reproducible runs within a larger robot-navigation inference stack.
+## Skills
 
-## Selected Projects
-
-### [PromptTrail](https://github.com/RLungWu/prompttrail)
-
-A **terminal app for thinking through research questions and decisions** with Claude Code and Codex. Ask either assistant or both, compare their answers side by side, and keep your own notes in the same timeline.
-
-- Keeps plain-text notes private by leaving them out of model requests.
-- Includes a scripted demo that runs offline, with no accounts or API keys.
-- Built with **TypeScript and Node.js**.
-
-### [RunGuard](https://github.com/RLungWu/RunGuard)
-
-A **regression-testing tool for ML experiments**, in early development. It compares baseline and candidate runs across seeds to judge whether a change is a real improvement, an unstable result, or a regression.
-
-- Implemented seed-paired comparison, bootstrap confidence intervals, effect sizes, and structured evidence that flags insufficient data.
-- Developed with typed Python, unit and integration tests, and GitHub Actions CI.
-- Currently reads local JSON; W&B and MLflow adapters are planned.
-
-### Independent Verifier for an AI Research Agent in Nuclear Fusion
-
-AI agents can produce scientific answers that look plausible but are wrong. This system **separates proposing an answer from checking it**, applied to plasma equilibrium design. I built it to automate a workflow around my advisor's research requirements.
-
-**My role:** I designed the entire system. AI coding agents (Claude and Gemini) wrote the implementation.
-
-- **Isolated:** the agent proposes design parameters inside a container and cannot modify the verifier, which runs outside it.
-- **Independently recomputed:** the verifier reruns each proposal with established physics codes at two grid resolutions. Each proposal is checked only once, and results go into a tamper-evident log.
-- **Adversarially tested:** on deliberately invalid cases, some written by another AI to target weaknesses, detection rose from **19 of 51** to **49 of 52** on an expanded set after hardening. All 12 valid controls passed.
-- **Status and limits:** the agent has not yet completed a full run. Most invalid cases are synthetic, so these results are not a real-world error rate, and passing does not prove the physics assumptions are correct.
-
-## Technical Skills
-
-- **Languages:** Python, TypeScript
-- **ML & Inference:** PyTorch, vLLM, MLX, NVIDIA Jetson AGX Orin
-- **Systems & Tools:** Linux, Slurm, GitHub Actions
+Python · TypeScript · PyTorch · vLLM · MLX · ROS 2 · NVIDIA Jetson · Linux · Slurm
 
 ## Education
 
-- **National Cheng Kung University (NCKU)** — M.S., Electrical Engineering (Computer Science / Info Track) · 2025–2027 (Expected)
-- **National Taiwan University (NTU)** — B.B.A., Information Management · 2020–2025
-- **Norwegian School of Economics (NHH)** — Six-month exchange
+- **National Cheng Kung University (NCKU)**: M.S., Electrical Engineering (Computer Science / Info Track), 2025–2027 (Expected)
+- **National Taiwan University (NTU)**: B.B.A., Information Management, 2020–2025
+- **Norwegian School of Economics (NHH)**: Exchange student, Sep 2024 – Feb 2025
 
 ## Currently Exploring
 
-Exploring **MLX and local LLM inference on Apple Silicon**, with an emphasis on understanding inference performance and system-level behavior.
+Local LLM inference on Apple Silicon with MLX.
