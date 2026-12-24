@@ -19,6 +19,7 @@ Developed software connecting language and vision-language models to a physical 
 
 ## Projects
 
+- **[Fjord](https://github.com/RLungWu/fjord)**: an experimental runtime that speeds up multi-turn LLM agents on Apple Silicon by reusing model state between tool calls.
 - **[PromptTrail](https://github.com/RLungWu/prompttrail)**: a terminal app for thinking through questions with Claude Code and Codex side by side, with your own notes in the same timeline.
 - **[RunGuard](https://github.com/RLungWu/RunGuard)**: a regression-testing tool for ML experiments that helps tell real improvements from unstable results. In early development.
 
@@ -31,7 +32,3 @@ Python · TypeScript · PyTorch · vLLM · MLX · ROS 2 · NVIDIA Jetson · Linu
 - **National Cheng Kung University (NCKU)**: M.S., Electrical Engineering (Computer Science / Info Track), 2025–2027 (Expected)
 - **National Taiwan University (NTU)**: B.B.A., Information Management, 2020–2025
 - **Norwegian School of Economics (NHH)**: Exchange student, Sep 2024 – Feb 2025
-
-## Currently Exploring
-
-Local LLM inference on Apple Silicon with MLX.
